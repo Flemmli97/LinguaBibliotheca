@@ -34,7 +34,7 @@ public class LinguaBibNeoForge {
     }
 
     public static void commands(RegisterCommandsEvent event) {
-        LinguaCommands.register(event.getDispatcher());
+        LinguaCommands.register(event.getDispatcher(), LinguaCommands.Requirements.VANILLA);
     }
 
     public static void registerPackets(RegisterPayloadHandlersEvent event) {
