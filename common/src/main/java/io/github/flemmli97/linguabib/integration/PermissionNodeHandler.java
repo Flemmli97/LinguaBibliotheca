@@ -9,13 +9,8 @@ import net.minecraft.server.permissions.PermissionLevel;
 import net.minecraft.server.permissions.Permissions;
 
 /**
- * Vanillas overhaul of command permissions now do not provide a context/player anymore
- * So its not really possible to call permission apis atm
- * Fabric has technically something setup but Neo does not.
- * To use Neos permission api a player is required.
+ * For now neo impl is not possible as
  * {@link net.minecraft.server.network.ServerGamePacketListenerImpl#parseCommand(String)} does not provide player anymore
- * <p>
- * Additionally both ftb ranks and luckperms/permission api seemed to auto generate permission nodes for each command node (although they are kinda broken/not updated for 26.4 too)
  */
 public class PermissionNodeHandler {
 

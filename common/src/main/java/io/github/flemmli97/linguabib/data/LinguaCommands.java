@@ -50,8 +50,6 @@ public class LinguaCommands {
 
     /**
      * See {@link PermissionNodeHandler}
-     * <p>
-     * For now only {@link Requirements#VANILLA} is used because of that
      */
     public interface Requirements<T> {
 
